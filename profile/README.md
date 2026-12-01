@@ -21,7 +21,7 @@ These discussions often deepen your understanding of key points and add new info
 
 | Date | Speaker | Topic |
 |------|---------|-------|
-| December 04, 2026 | Blaine Mooers | AI in protein structure determination |
+| December 04, 2026 | Blaine Mooers |Protein Crystallography on OSCER|
 | December 11, 2026 | Andy Fagg, University of Oklahoma, Computer Science | Part 1 of a tutorial on ZeroToNeuro   |
 |------|---------|-------|
 | January 16, 2027 | Pietro Dall'Olio, Computer Science, Lyon College | TBA |
