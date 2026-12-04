@@ -21,7 +21,6 @@ These discussions often deepen your understanding of key points and add new info
 
 | Date | Speaker | Topic |
 |------|---------|-------|
-| December 04, 2026 | Blaine Mooers |Protein Crystallography on OSCER|
 | December 11, 2026 | Andy Fagg, University of Oklahoma, Computer Science | Part 1 of a tutorial on ZeroToNeuro   |
 |------|---------|-------|
 | January 16, 2027 | Pietro Dall'Olio, Computer Science, Lyon College | TBA |
@@ -90,10 +89,11 @@ These lists are not prescriptive; please use them as inspiration.
 | Date | Speaker | Affiliation |Talk title | Video Link | Repository Link(s) |
 |------|---------|-------------|-----------|------------|--------------------| 
 | **2026** | | | | | |
+| December 04, 2026 | Blaine Mooers |OUHSC  | Protein Crystallography on OSCER|  |    |
 | October 16, 2026 | Christopher Brown and Thomas Mustard  | formerly Schrödinger Inc.| AI in Materials Science: Careers, History, Today, and What Is Next |[video](https://mediasite.ou.edu/Mediasite/Channel/odsw/watch/7f4acb7c4bd646f0b9901dfd462e5bb11d?sortBy=most-recent)  | |
 | September 18, 2026 | Chase Brown | University of Central Florida |Self-driving labs: Toward the 'transformer moment' for all of science  |[video]()  |  |
 | August 28 | Cory Giles | Wren Lab, OMRF | Demystifying the "Agentic Stack" |[video](https://mediasite.ou.edu/Mediasite/Channel/odsw/watch/74737f0b175e4ed79c5deee5a36a89ab1d?sortBy=most-recent)  | [repository](https://github.com/gilesc/DSW-August-2026) | |
-|July 17 |Muralidharan (Murali) Jayaraman | SCC, OUHCS| From Workflows to Multi-Agent Automation: The Logical Progression of AI in Biology Research  |[video](https://mediasite.ou.edu/Mediasite/Play/1ca347229867432dbd57d608d6df4ecd1d) | [repository](https://github.com/Oklahoma-Data-Science-Workshop/2026-jayaraman/blob/main/README.md)  |
+|July 17 |Muralidharan (Murali) Jayaraman | SCC, OUHSC| From Workflows to Multi-Agent Automation: The Logical Progression of AI in Biology Research  |[video](https://mediasite.ou.edu/Mediasite/Play/1ca347229867432dbd57d608d6df4ecd1d) | [repository](https://github.com/Oklahoma-Data-Science-Workshop/2026-jayaraman/blob/main/README.md)  |
 | June 19|  Michal Winnicki| Barth Lab, EPFL, Lausanne, Switzerland | Beyond Nature: the past, present, and future of de novo protein design | [video](https://mediasite.ou.edu/Mediasite/Channel/odsw/watch/cbbc4390bb524185af44d46909d70dca1d?sortBy=most-recent) | [repository](https://github.com/Oklahoma-Data-Science-Workshop/2026-winnicki-june/blob/main/README.md) |
 | May 15 | Marcus Birkenkrahe| Computer Science, Lyon College |   The Personal Software Era - Teaching Agentic AI and Coding to Absolute Beginners in a Data Science Course | [video](https://mediasite.ou.edu/Mediasite/Channel/odsw/watch/5e30e1fa06e54dcf9b2836cc4079f1811d?sortBy=most-recent) |  |
 | March 21      | Xijin (Steven)  Ge|  Statistics and Math, South Dakota State University |  Vibe writing with Claude Code | [video](https://mediasite.ou.edu/Mediasite/Channel/odsw/watch/662f47f5d0c349b3807b692b387fa9071d?sortBy=most-recent)     |     |
