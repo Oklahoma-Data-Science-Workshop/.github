@@ -90,7 +90,7 @@ These lists are not prescriptive; please use them as inspiration.
 |------|---------|-------------|-----------|------------|--------------------| 
 | **2026** | | | | | |
 | December 04, 2026 | Blaine Mooers |OUHSC  | Protein Crystallography on OSCER| [video]() |  [repository](https://github.com/Oklahoma-Data-Science-Workshop/2026-mooers-december)  |
-| October 16, 2026 | Christopher Brown and Thomas Mustard  | formerly Schrödinger Inc.| AI in Materials Science: Careers, History, Today, and What Is Next |[video](https://mediasite.ou.edu/Mediasite/Channel/odsw/watch/7f4acb7c4bd646f0b9901dfd462e5bb11d?sortBy=most-recent)  | |
+| October 16, 2026 | Christopher Brown and Thomas Mustard  | formerly Schrödinger Inc.| AI in Materials Science: Careers, History, Today, and What Is Next |[video](https://mediasite.ou.edu/Mediasite/Channel/odsw/watch/7f4acb7c4bd646f0b9901dfd462e5bb11d?sortBy=most-recent)  | [repository](https://github.com/Oklahoma-Data-Science-Workshop/2026-brown-mustard-october) |
 | September 18, 2026 | Chase Brown | University of Central Florida |Self-driving labs: Toward the 'transformer moment' for all of science  |[video]()  |  |
 | August 28 | Cory Giles | Wren Lab, OMRF | Demystifying the "Agentic Stack" |[video](https://mediasite.ou.edu/Mediasite/Channel/odsw/watch/74737f0b175e4ed79c5deee5a36a89ab1d?sortBy=most-recent)  | [repository](https://github.com/gilesc/DSW-August-2026) | |
 |July 17 |Muralidharan (Murali) Jayaraman | SCC, OUHSC| From Workflows to Multi-Agent Automation: The Logical Progression of AI in Biology Research  |[video](https://mediasite.ou.edu/Mediasite/Play/1ca347229867432dbd57d608d6df4ecd1d) | [repository](https://github.com/Oklahoma-Data-Science-Workshop/2026-jayaraman/blob/main/README.md)  |
