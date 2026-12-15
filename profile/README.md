@@ -88,7 +88,7 @@ These lists are not prescriptive; please use them as inspiration.
 | Date | Speaker | Affiliation |Talk title | Video Link | Repository Link(s) |
 |------|---------|-------------|-----------|------------|--------------------| 
 | **2026** | | | | | |
-| December 11, 2026 | Andy Fagg, University of Oklahoma, Computer Science | Part 1 of a tutorial on ZeroToNeuro   | [video]() |  [repository](https://github.com/Oklahoma-Data-Science-Workshop/2026-fagg-december)  |
+| December 11, 2026 | Andy Fagg | University of Oklahoma, Computer Science | Part 1 of a tutorial on ZeroToNeuro   | [video]() |  [repository](https://github.com/Oklahoma-Data-Science-Workshop/2026-fagg-december)  |
 | December 04, 2026 | Blaine Mooers |OUHC  | Protein Crystallography on OSCER| [video]() |  [repository](https://github.com/Oklahoma-Data-Science-Workshop/2026-mooers-december)  |
 | October 16, 2026 | Christopher Brown and Thomas Mustard  | formerly Schrödinger Inc.| AI in Materials Science: Careers, History, Today, and What Is Next |[video](https://mediasite.ou.edu/Mediasite/Channel/odsw/watch/7f4acb7c4bd646f0b9901dfd462e5bb11d?sortBy=most-recent)  | [repository](https://github.com/Oklahoma-Data-Science-Workshop/2026-brown-mustard-october) |
 | September 18, 2026 | Chase Brown | University of Central Florida |Self-driving labs: Toward the 'transformer moment' for all of science  |[video]()  |  |
