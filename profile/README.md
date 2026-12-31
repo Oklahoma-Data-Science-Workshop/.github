@@ -22,12 +22,11 @@ These discussions often deepen your understanding of key points and add new info
 | Date | Speaker | Topic |
 |------|---------|-------|
 | January 16, 2027 | Pietro Dall'Olio, Computer Science, Lyon College | TBA |
-|------|---------|-------|
 | February 20, 2027 | Andy Fagg, University of Oklahoma, Computer Science | Part 2 of a tutorial on ZeroToNeuro |
 | March 20, 2027 |  Christopher Fennell, Oklahoma State U., HPC director and Chair of Chemistry  | TBA |
 | April 16, 2027 | Jindahl Shah, Oklahoma State U. | TBA |
 | May 21, 2027 | OPEN | TBA |
-| June 18, 2027 | Marcus Birkenkrahe | My Favorite Programming Language Is English: Notes from a Fallen Fortress|
+| June 18, 2027 | Marcus Birkenkrahe, Augustana University, Computer Science Department | My Favorite Programming Language Is English: Notes from a Fallen Fortress|
 | July 16, 2027 | OPEN | |
 | August 20, 2027 | OPEN | |
 | September 17, 2027 | OPEN | |
