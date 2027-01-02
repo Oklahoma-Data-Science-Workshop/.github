@@ -21,7 +21,7 @@ These discussions often deepen your understanding of key points and add new info
 
 | Date | Speaker | Topic |
 |------|---------|-------|
-| January 16, 2027 | Pietro Dall'Olio, Computer Science, Lyon College | TBA |
+| January 16, 2027 | Pietro Dall'Olio, Computer Science, Lyon College | Tackling Inverse Problems in Hadron Physics using Artificial Neural Networks |
 | February 20, 2027 | Andy Fagg, University of Oklahoma, Computer Science | Part 2 of a tutorial on ZeroToNeuro |
 | March 20, 2027 |  Christopher Fennell, Oklahoma State U., HPC director and Chair of Chemistry  | TBA |
 | April 16, 2027 | Jindahl Shah, Oklahoma State U. | TBA |
